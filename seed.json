@@ -1,0 +1,10 @@
+[
+  {"title": "Frontend Developer Intern", "company": "BrightPixel Labs", "domain": "Web Development", "location": "Remote", "duration_months": 2, "skills": ["HTML", "CSS", "JavaScript"]},
+  {"title": "Data Analyst Intern", "company": "InsightWorks", "domain": "Data Science", "location": "Chennai", "duration_months": 3, "skills": ["Python", "Excel", "SQL"]},
+  {"title": "UI/UX Design Intern", "company": "Pixel & Pen Studio", "domain": "Design", "location": "Remote", "duration_months": 2, "skills": ["Figma", "Wireframing"]},
+  {"title": "Cloud Support Intern", "company": "NimbusNet", "domain": "Cloud Computing", "location": "Bengaluru", "duration_months": 3, "skills": ["AWS", "Linux", "Networking"]},
+  {"title": "Digital Marketing Intern", "company": "GrowthLoop", "domain": "Marketing", "location": "Remote", "duration_months": 1, "skills": ["SEO", "Content Writing"]},
+  {"title": "Python Developer Intern", "company": "CodeNest Technologies", "domain": "Web Development", "location": "Coimbatore", "duration_months": 2, "skills": ["Python", "Flask", "Git"]},
+  {"title": "Machine Learning Intern", "company": "NeuralBridge", "domain": "Data Science", "location": "Remote", "duration_months": 3, "skills": ["Python", "Pandas", "Scikit-learn"]},
+  {"title": "Graphic Design Intern", "company": "ColorCraft", "domain": "Design", "location": "Hyderabad", "duration_months": 1, "skills": ["Canva", "Photoshop"]}
+]
