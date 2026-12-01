@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Secure Internship Applications</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#results">Skip to internship listings</a>
+
+  <header class="site-header">
+    <h1>Internship Board</h1>
+    <p>Browse internships and apply securely.</p>
+  </header>
+
+  <main>
+    <form id="filter-form" class="filters" role="search"
+          aria-label="Search and filter internships">
+      <div class="field">
+        <label for="search">Search internships</label>
+        <input type="search" id="search" maxlength="60"
+               placeholder="Title, company or skill" autocomplete="off">
+      </div>
+      <div class="field">
+        <label for="domain">Domain</label>
+        <select id="domain">
+          <option value="">All domains</option>
+        </select>
+      </div>
+      <button type="reset" id="reset-btn" class="secondary">Clear filters</button>
+    </form>
+
+    <p id="status" class="status" role="status" aria-live="polite"></p>
+    <div id="state" class="state" hidden></div>
+    <section id="results" class="grid" aria-label="Internship listings"
+             aria-busy="false"></section>
+
+    <nav id="pagination" class="pagination" aria-label="Pagination" hidden>
+      <button type="button" id="prev-btn" class="secondary">Previous</button>
+      <span id="page-info"></span>
+      <button type="button" id="next-btn" class="secondary">Next</button>
+    </nav>
+  </main>
+
+  <dialog id="apply-dialog" aria-labelledby="apply-title">
+    <form id="apply-form" novalidate>
+      <h2 id="apply-title">Apply for this internship</h2>
+      <p id="apply-subtitle" class="muted"></p>
+      <div id="form-alert" class="alert" role="alert" hidden></div>
+
+      <input type="hidden" id="internship_id" name="internship_id">
+
+      <div class="field">
+        <label for="full_name">Full name</label>
+        <input type="text" id="full_name" name="full_name" maxlength="80"
+               autocomplete="name" required aria-describedby="full_name-error">
+        <p class="field-error" id="full_name-error"></p>
+      </div>
+
+      <div class="field">
+        <label for="email">Email address</label>
+        <input type="email" id="email" name="email" maxlength="254"
+               autocomplete="email" required aria-describedby="email-error">
+        <p class="field-error" id="email-error"></p>
+      </div>
+
+      <div class="field">
+        <label for="phone">Phone number</label>
+        <input type="tel" id="phone" name="phone" maxlength="20"
+               autocomplete="tel" required aria-describedby="phone-error">
+        <p class="field-error" id="phone-error"></p>
+      </div>
+
+      <div class="field">
+        <label for="message">Message (optional)</label>
+        <textarea id="message" name="message" rows="3" maxlength="500"
+                  aria-describedby="message-error"></textarea>
+        <p class="field-error" id="message-error"></p>
+      </div>
+
+      <div class="actions">
+        <button type="button" id="cancel-btn" class="secondary">Cancel</button>
+        <button type="submit" id="submit-btn">Submit application</button>
+      </div>
+    </form>
+  </dialog>
+
+  <footer>
+    <p>Internship Board &copy; 2026. Frontend and API protected with validation, rate limits and secure headers.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
