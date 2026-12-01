@@ -1,0 +1,18 @@
+{
+  "name": "edvyro-secure-application-integration",
+  "version": "1.0.0",
+  "description": "Internship frontend connected to a secured Express API with a validated application form",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "license": "MIT"
+}
